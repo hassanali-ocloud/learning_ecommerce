@@ -1,5 +1,7 @@
 import psycopg2
 
+import utils.transport
+import utils.session
 conn = psycopg2.connect(host="localhost", dbname="postgres", user="postgres", password="zxcv1234Z@", port=5432)
 cur = conn.cursor()
 

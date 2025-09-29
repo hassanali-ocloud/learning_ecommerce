@@ -1,5 +1,7 @@
 import pandas as pd
 
+import utils.transport
+import utils.session
 # From a Python list
 data = [10, 20, 30, 40]
 s = pd.Series(data)
