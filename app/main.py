@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from app.db.session import engine, Base
 from app.core.exceptions.exception_main import setup_exception_handlers
 from app.api.v1.routes import (products as products_v1, users as users_v1,
+import utils.transport
+import utils.session
     cart as cart_v1, order as order_v1)
 
 app = FastAPI()
